@@ -46,8 +46,11 @@ int main()
 # Output:
 
 Integer literal = 10
+
 Float literal = 12.5
+
 Character literal = A
+
 String literal = Hello
 
 # Result: 
