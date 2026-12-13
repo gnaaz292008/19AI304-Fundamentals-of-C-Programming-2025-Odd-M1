@@ -98,6 +98,7 @@ int main()
 }
 # Output:
 Macro constant = 3.14
+
 Constant variable = 10
 
 # Result: 
@@ -143,8 +144,11 @@ int main()
 }
 # Output:
 Integer literal = 10
+
 Float literal = 12.5
+
 Character literal = A
+
 String literal = Hello
 # Result: 
 Thus, the C program to demonstrate different data types (int, float, double, and char) and display their values using printf() was executed successfully.
@@ -296,6 +300,7 @@ int main()
 }
 # Output:
 Enter a character: A
+
 Vowel
 
 # Result: 
