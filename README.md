@@ -27,31 +27,11 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
-#include <stdio.h>
+<img width="851" height="506" alt="image" src="https://github.com/user-attachments/assets/4a37e5d1-34a5-4be0-b60c-75e5ca430c43" />
 
-int main()
-{
-    int a = 10;
-    float b = 12.5;
-    char c = 'A';
-    char str[] = "Hello";
-
-    printf("Integer literal = %d\n", a);
-    printf("Float literal = %.1f\n", b);
-    printf("Character literal = %c\n", c);
-    printf("String literal = %s\n", str);
-
-    return 0;
-}
 # Output:
+<img width="350" height="151" alt="image" src="https://github.com/user-attachments/assets/3b9bdb48-6bc6-4a2f-b378-343aef43da1b" />
 
-Integer literal = 10
-
-Float literal = 12.5
-
-Character literal = A
-
-String literal = Hello
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -84,22 +64,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
-#include <stdio.h>
-#define PI 3.14
+<img width="892" height="394" alt="image" src="https://github.com/user-attachments/assets/02c5c627-0f86-4579-84d4-2d356d828319" />
 
-int main()
-{
-    const int num = 10;
-
-    printf("Macro constant = %.2f\n", PI);
-    printf("Constant variable = %d", num);
-
-    return 0;
-}
 # Output:
-Macro constant = 3.14
-
-Constant variable = 10
+<img width="387" height="138" alt="image" src="https://github.com/user-attachments/assets/58d5aaaa-a872-4e5c-a791-fec0a819d535" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -126,30 +94,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
-#include <stdio.h>
+<img width="921" height="514" alt="image" src="https://github.com/user-attachments/assets/2c8be873-e4de-4ff5-9fac-03c52a938199" />
 
-int main()
-{
-    int a = 10;
-    float b = 12.5;
-    char c = 'A';
-    char str[] = "Hello";
-
-    printf("Integer literal = %d\n", a);
-    printf("Float literal = %.1f\n", b);
-    printf("Character literal = %c\n", c);
-    printf("String literal = %s\n", str);
-
-    return 0;
-}
 # Output:
-Integer literal = 10
+<img width="559" height="181" alt="image" src="https://github.com/user-attachments/assets/d4b3f378-2fe3-48b3-aba7-9cc37f818c0a" />
 
-Float literal = 12.5
-
-Character literal = A
-
-String literal = Hello
 # Result: 
 Thus, the C program to demonstrate different data types (int, float, double, and char) and display their values using printf() was executed successfully.
 
@@ -190,63 +139,11 @@ Thus, the C program to demonstrate different data types (int, float, double, and
 ### Step 8:   
   Stop
 # Program:
-#include <stdio.h>
+<img width="701" height="635" alt="image" src="https://github.com/user-attachments/assets/9209cae9-9351-42dd-9fe1-2c93f4973f55" />
 
-int main()
-{
-    int a, b;
-
-    printf("Enter two integers: ");
-    scanf("%d %d", &a, &b);
-
-    printf("\nArithmetic Operations\n");
-    printf("Addition = %d\n", a + b);
-    printf("Subtraction = %d\n", a - b);
-    printf("Multiplication = %d\n", a * b);
-    printf("Division = %d\n", a / b);
-    printf("Remainder = %d\n", a % b);
-
-    printf("\nBitwise Operations\n");
-    printf("AND = %d\n", a & b);
-    printf("OR = %d\n", a | b);
-    printf("XOR = %d\n", a ^ b);
-    printf("Left Shift = %d\n", a << 1);
-    printf("Right Shift = %d\n", a >> 1);
-    printf("NOT of a = %d\n", ~a);
-    printf("NOT of b = %d\n", ~b);
-
-    return 0;
-}
 # Output:
-Enter two integers: 10 2
+<img width="377" height="429" alt="image" src="https://github.com/user-attachments/assets/3eb66e28-f4a5-4934-aa06-75c08515ab62" />
 
-Arithmetic Operations
-
-Addition = 12
-
-Subtraction = 8
-
-Multiplication = 20
-
-Division = 5
-
-Remainder = 0
-
-Bitwise Operations
-
-AND = 2
-
-OR = 10
-
-XOR = 8
-
-Left Shift = 20
-
-Right Shift = 5
-
-NOT of a = -11
-
-NOT of b = -3
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -292,28 +189,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
-#include <stdio.h>
+<img width="757" height="473" alt="image" src="https://github.com/user-attachments/assets/f9ba2b28-6caa-4802-b7e2-c12ed2c7c50e" />
 
-int main()
-{
-    char ch;
-
-    printf("Enter a character: ");
-    scanf("%c", &ch);
-
-    (ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'||
-     ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U') ?
-     printf("Vowel") :
-     ((ch>='0'&&ch<='9') ? printf("Digit") :
-     (((ch>='a'&&ch<='z')||(ch>='A'&&ch<='Z')) ?
-     printf("Consonant") : printf("Special Symbol")));
-
-    return 0;
-}
 # Output:
-Enter a character: A
+<img width="561" height="98" alt="image" src="https://github.com/user-attachments/assets/b810830f-22db-426d-818f-d36475e48e82" />
 
-Vowel
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
