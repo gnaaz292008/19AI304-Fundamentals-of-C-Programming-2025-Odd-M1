@@ -221,19 +221,31 @@ int main()
 Enter two integers: 10 2
 
 Arithmetic Operations
+
 Addition = 12
+
 Subtraction = 8
+
 Multiplication = 20
+
 Division = 5
+
 Remainder = 0
 
 Bitwise Operations
+
 AND = 2
+
 OR = 10
+
 XOR = 8
+
 Left Shift = 20
+
 Right Shift = 5
+
 NOT of a = -11
+
 NOT of b = -3
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
